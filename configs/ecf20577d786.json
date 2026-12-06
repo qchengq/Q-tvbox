@@ -1,0 +1,847 @@
+{
+    "spider": "./qixia.jar",
+    "wallpaper": "https://深色壁纸.xxooo.cf/",
+    "logo": "https://gitee.com/xmbjmjk/slt/raw/master/logo.gif",
+ "lives": [
+ {
+      "name": "IPv4",
+      "type": 0,
+      "url": "./live.txt",
+      "ua": "okhttp/3.12.13",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }],
+
+	"sites":[
+{"key":"豆瓣",
+      "name":"📚七夏文化传媒📚",
+      "type": 3,
+      "api": "csp_DouDou",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+	},
+{"key": "csp_KungFu404","name":"📚七夏┃阿里设置","type": 3, "api": "csp_KungFu404", "searchable":1,"filterable": 0, "changeable":0,"jar":"./lib/alibaba.jar","ext":"http://127.0.0.1:9978/tvbox/tok.txt+4k|fhd|auto"},
+
+{
+            "key": "hipy_js_好趣网",
+            "name": "📚七夏┃好趣网",
+            "type": 3,
+            "api": "./lib/drpy_libs/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "order_num": 87,
+            "ext": "./zbjs/好趣网.js"
+        }, 
+         {
+      "key": "玩偶",
+      "name": "📚七夏┃玩偶",
+      "type": 3,
+      "api": "csp_WoGG",
+      "jar" : "./jar/wogg.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": {
+        "Cloud-drive": "tvfan/Cloud-drive.txt",
+        "from": "4k|auto",
+        "siteUrl": "https://www.wogg.link/",
+        "danMu": "弹"
+      }
+    },
+
+{"key": "360zy","name": "📚七夏┃360","type": 1,"api": "https://360zy.com/api.php/provide/vod?","searchable": 1,"changeable": 1,"categories": ["动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","古装片","悬疑片","犯罪片","灾难片","国产剧","香港剧","韩国剧","欧美剧","台湾剧","日本剧","海外剧","泰国剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","欧美动漫","日韩动漫","现代都市","脑洞悬疑","年代穿越","古装仙侠","女频恋爱","成长逆袭","反转爽剧"]},
+
+{"key": "hipy_js_采集之王[合]","name": "📚七夏┃采集王","type": 3,"api": "./lib/drpy_libs/drpy2.min.js","searchable": 1,"quickSearch": 1,"filterable": 1,"order_num": 210,"ext": "./lib/采集之王.js?type=url&params=./lib/采集静态.json"},
+
+
+{"key":"剧圈圈","name":"📚七夏┃剧圈","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/剧圈圈.json"},
+
+
+{"key":"csp_xBPQ_九八","name":"📚七夏┃九八影","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/98影视.json"},
+
+{"key":"csp_七新","name":"📚七夏┃七新影","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/七新影视.json"},
+
+
+{"key":"酷看","name":"📚七夏┃酷看","type":3,"api":"csp_Kkys","timeout":15,"searchable":1,"quickSearch":1,"playerType":1,"changeable":1},
+
+
+{"key":"4K影视","name":"📚七夏┃4K影视","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/4K影视.json"},
+
+{
+    "key": "小城影视",
+      "name": "📚七夏┃小城",
+      "type": 3,
+      "api": "csp_NanGua",
+      "searchable": 1,
+      "changeable": 1
+    },
+
+    {
+      "key": "drpy_js_4k剧院",
+      "name": "📚七夏┃4k剧院",
+      "type": 3,
+      "api": "./lib/drpy_libs/drpy2.min.js",
+      "ext": "./zbjs/4k剧院.js"
+    },
+
+    {
+      "key": "drpy_js_4khdr",
+      "name": "📚七夏┃4kHDR",
+      "type": 3,
+      "api": "./lib/drpy_libs/drpy2.min.js",
+      "ext": "./zbjs/4khdr.js"
+    },	
+
+
+ {
+      "key": "剧集",
+      "name": "📚七夏┃剧集",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": {"搜索url": "https://wap.ijujitv.cc/search/-------------.html?wd=**",
+      "分类url": "https://wap.ijujitv.cc/show/{cateId}--------{catePg}---{year}.html",
+        "分类": "陆剧$6#日剧$2#美剧$3#泰剧$4#港剧$7#台剧$8#短剧$9"
+      }
+    },
+
+
+{"key": "玩小偶哥哥","name":"📚七夏┃玩小偶","type":3,"api":"csp_XYQHikerAL","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/玩偶哥哥.json"},
+
+    {
+            "key": "qimaoys",
+            "name": "📚七夏┃七猫",
+            "type": 3,
+            "api": "csp_XBPQ",
+            
+            "ext": {
+                "主页url": "http://www.qimaoym.com",
+                "数组":"class=\"module-item-cover\">&&class=\"module-item\">",
+                "标题": "title=\"&&\"",
+                "副标题": "module-item-text\">&&</div>",
+                "链接":"href=\"&&\"",
+                "图片": "data-src=\"&&\"",
+                "嗅探词": ".mp4#m3u8#.m3u8#/tos/#.flv#video/tos",
+                "搜索url": "http://www.qimaoym.com/index.php/vod/search/wd/{wd}",
+                "影片类型": "<div class=\"module-info-tag\">&&立即播放",
+                "线路数组": "module-tab-item tab-item\"&&</div>",
+                 "线路标题": "<span>&&</small>[替换:</span><small>>>🍥]+集",
+                 "播放数组":"class=\"module-blocklist\">&&</div",
+                 "播放列表":"<a&&</a",
+                 "播放标题":"<span&&</span",
+                "导演": "导演：&&</div>",
+                "主演": "主演：&&</div>",
+                "分类": "电影$1#连续剧$2#动漫$4#综艺$3#短剧$28#少儿$38",
+                "分类url": "http://www.qimaoym.com/index.php/vod/show/area/{area}/by/{by}/id/{cateId}/page/{catePg}/year/{year}.html"
+        }},
+		{
+            "key": "可达影视",
+            "name": "📚七夏┃可达",
+            "type": 3,
+            "playerType": 2,
+            "playUrl": "https://kedays.org/play/?url=",
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "请求头": "User-Agent$MOBILE_UA",
+                "主页url": "https://kedays.org",
+                "首页": "120",
+                "起始页": "1",
+                "数组": "pic\">&&</li>",
+                "标题": "title=\"&&\"",
+                "图片": "data-original=\"&&\"",
+                "副标题": "text-overflow\">&&</p >",
+                "链接": "href=\"&&\"",
+                "简介": "pb-10*>&&</p >",
+                "线路数组": "data-target=\"#ewave-playlist&&</li>",
+                "线路标题": ">&&<em>[不包含:线路1]",
+                "倒序": "0",
+                "播放数组": "ewave-playlist-content&&</ul>",
+                "播放列表": "<a&&/a>",
+                "播放标题": ">&&<",
+                "播放链接": "href=\"&&\"",
+                "跳转播放链接": "urlDecode(var player_*url\":\"&&\")",
+              "跳转解析": "默认$https://kedays.org/play/?url=",  
+                "嗅探词": ".mp4#.m3u8#.flv",
+                "搜索模式": "1",
+                "搜索url": "/so/{wd}----------{pg}---.html",
+                "搜索数组": "pic\">&&</li>",
+                "搜索副标题": "text-overflow\">&&</p >",
+                "搜索链接": "href=\"&&\"",
+                "分类url": "https://kedays.org/shaixuan/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+                "分类": "电影&剧集&综艺&动漫&少儿&短剧",
+                "分类值": "dianying&lianxuju&zongyi&dongman&shaoer&duanju"
+            }
+        },
+{"key":"子子影视","name":"📚七夏┃子子","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/子子.json"},
+
+
+       
+{"key":"文采","name":"📚七夏┃文采","type":3,"api":"csp_Jpys","playerType":2,"searchable":1,"quickSearch":1,"changeable":1},
+   
+          {
+            "key": "三米ys",
+            "name": "📚七夏┃三米",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "ext": {
+                "分类url": "http://www.9-here.com/index.php/s/S-id-{cateId}-{catePg}/area/{area}/by/{by}/class/{class}/lang/{lang}/year/{year}.html[http://www.9-here.com/index.php/t/S-{cateId}-{catePg}.html]",
+                "分类": "电影$movie#连续剧$drama#动漫$comic#综艺$tvshow"
+            }
+        }, 	
+
+{"key": "畅梦","name": "📚七夏┃畅梦","type": 3,"api": "./lib/drpy2.min.js","ext": "./lib/畅梦.js"},
+
+
+     {"key":" 百姓 ","name":"📚七夏┃农民2","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":{"简介":"⚠️特别提醒您⚠️请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p >","分类url":"https://www.gymboreejn.com/vodshow/{cateId}-{area}--{class}-----{catePg}---{year}.html[https://www.gymboreejn.com/vodtype/{cateId}.html]","分类":"电影$1#剧集$2#综艺$3#动漫$4#动画片$29#短剧$31#影视解说$32#邵氏电影$39"}}, 
+   
+
+
+    {"key": "白嫖者","name": "📚七夏┃白嫖","type": 3,"api": "csp_XBPQ","ext": {"分类url": "https://www.qyzf88.com/qyvodshow/{cateId}-{area}-{by}-{class}-----{catePg}---{year}.html","分类":"电影$1#电视剧$2#动漫$4#综艺$3","副标题":"class=\"pic-text text-right\"&&</span>","简介":"⚠️特别提醒您⚠️请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p >"}},
+
+
+
+{"key":"1080","name":"📚七夏┃1080P","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/1080.json"},
+
+{"key":"老六影视","name":"📚七夏┃老六","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/老六影视.json"},
+
+
+{"key": "凯奇追剧","name": "📚七夏┃凯奇","type": 3,"api": "csp_XBPQ","ext": {"简介":"+hl-content-text\">&&</span>","分类url": "https://www.kqyy.tv/vodshow/area/{area}/class/{class}/id/{cateId}/page/{catePg}/year/{year}.html","分类": "电影$dianying#连续剧$lianxuju#动漫$dongman#综艺$zongyi#短剧$duanshipin"}},
+
+{"key":"南瓜","name":"📚七夏┃南瓜","type":3,"api":"csp_NanGua","timeout":15,"playerType":2,"searchable":1,"quickSearch":1,"changeable":1},
+
+
+{"key":"萌米","name":"📚七夏┃萌米","type":3,"api":"csp_AppTT","timeout":15,"playerType":1,"ext":"AO7TcBkd8Iifux0Y8Qze6tVlMg=="},
+
+
+
+{"key":"zxzj","name":"📚七夏┃在线","type":3,"api":"csp_Zxzj","timeout":15,"searchable":1,"quickSearch":1,"changeable":1,"ext":"https://www.zxzja.com/"},
+
+{
+      "key": "厂长",
+      "name": "📚七夏┃厂长",
+      "type": 3,
+      "api": "csp_NewCz",
+      "timeout": 15,
+      "playerType": 2,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "https://czzy.top/"
+    },
+
+
+
+{"key":"csp_xBPQ可可","name":"📚七夏┃可可","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/可可影视.json"},
+
+
+{"key":"csp_xBPQ看客影视","name":"📚七夏┃看客","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/看客影视.json"},
+
+{"key":"农民影视","name":"📚七夏┃农民","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/nongmin.json"},
+
+{"key": "奈飞影视","name":"📚七夏┃鸭奈飞","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/ynfys.json"},
+
+{"key": "奈飞中文","name":"📚七夏┃奈飞","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/nfzw.json"},
+
+{"key":"热播之家","name":"📚七夏┃热播","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/rebozj.json"},
+
+{"key":"TVB云播","name":"📚七夏┃云播","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/TVB.json"},
+
+{"key":"csp_Kuaikan","name":"📚七夏┃快看","type":3,"api":"csp_Kuaikan","searchable":1,"quickSearch":1,"filterable":1},
+
+
+{"key":"csp_xBPQ_疯狗","name":"📚七夏┃疯狗","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/fgys.json"},
+
+{"key":"csp_vs","name":"📚七夏┃VS秒播","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/vsys.json"},
+
+
+{"key":"csp_星辰","name":"📚七夏┃星辰","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/xcys.json"},
+
+
+{"key":"光棍影视","name":"📚七夏┃光棍","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/guangun.json"},
+
+{"key": "VIP影视","name": "📚七夏┃VIP秒播","type": 3,"api": "csp_XPath","searchable": 1,"quickSearch": 1,"filterable": 0,"ext": "./lib/VIPyingshi.json"},
+
+{"key":"美柏","name":"📚七夏┃美柏","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/美柏.json"},
+
+
+{"key":"HDmoli","name":"📚七夏┃魔力","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/HDmoli.json"},
+
+
+{"key":"策驰影院","name":"📚七夏┃策驰","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/cechi.json"},
+
+
+
+{"key":"Vidhub视频","name": "📚七夏┃视频库","type": 3,"api": "csp_XBPQ","searchable": 1,"quickSearch": 1,"filterable": 1,"ext":"./lib/Vidhub.json"},
+
+{"key":"石榴影视","name": "📚七夏┃石榴","type": 3,"api":"csp_XBPQ","searchable": 1,"quickSearch": 1,"filterable": 1,"ext":"./lib/shiliu.json"},
+
+
+{"key":"看片狂人","name":"📚七夏┃看片狂","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":{"免嗅":"1","线路数组":"class=\"fed-drop-btns fed-padding&&</li>","搜索url":"https://www.kpkuang.fun/vodsearch/-------------.html?wd={wd}","分类url":"https://www.kpkuang.fun/vodshow/{cateId}-{area}-time------{catePg}---{year}--.html[https://www.kpkuang.one/vodtype/{cateId}/]","分类":"国产剧$13#电影$1#连续剧$2#综艺$3#动漫$4"}},
+
+{"key": "晨光电影","name": "📚七夏┃晨光","type": 3,"api": "csp_XBPQ","ext": {"简介":"剧情介绍: +white-space: initial;\">&&</div>","数组":"fed-list-item fed-padding fed-col-xs4 fed-col-sm3 fed-col-md2\">&&</li>","图片":"data-original=\"&&\"","标题":"fed-visible fed-part-eone\" href=*>&&</a>","副标题":"fed-text-white fed-text-center\">&&</span>","线路数组":"fed-drop-btns fed-padding fed-col-xs3 fed-col-md2\">&&</li>","分类url": "https://www.cgdyw.net/s/{cateId}/area/{area}/page/{catePg}/year/{year}.html","分类": "短剧$duanju#电视剧$lianxuju#电影$dianying#动漫$dongman#综艺$zongyi"}},
+
+{"key": "高清在线","name": "📚七夏┃高清晰","type": 3,"api": "csp_XBPQ","ext": {"简介":"剧情介绍: +stui-pannel_bd\">&&</div>","线路数组":"stui-pannel__head bottom-line active clearfix\">&&</div>","分类url": "https://www.gxfiber.com/vodshow/{cateId}-{area}--{class}-----{catePg}---{year}.html","分类": "短剧$duanju#电视剧$dsj#电影$dy#动漫$dm#综艺$zy"}},
+
+{
+            "key": "hipy_js_爱看农民[优]",
+            "name": "📚七夏┃工人",
+            "type": 3,
+            "api": "./lib/drpy_libs/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "order_num": 147,
+            "ext": "./lib/爱看农民[优].js"
+        },
+{
+            "key": "hipy_js_爱看机器人",
+            "name": "📚七夏┃爱看",
+            "type": 3,
+            "api": "./lib/drpy_libs/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "order_num": 148,
+            "ext": "./lib/爱看机器人[虫].js"
+        },
+{
+            "key": "hipy_js_白嫖者联盟",
+            "name": "📚七夏┃白嫖",
+            "type": 3,
+            "api": "./lib/drpy_libs/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "order_num": 159,
+            "ext": "./lib/白嫖者联盟.js"
+        },
+{
+            "key": "hipy_js_大师兄影视[优]",
+            "name": "📚七夏┃大师兄",
+            "type": 3,
+            "api": "./lib/drpy_libs/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "order_num": 80,
+            "ext": "./lib/大师兄影视[优].js"
+        },
+{
+            "key": "hipy_js_多多追剧",
+            "name": "📚七夏┃多追剧",
+            "type": 3,
+            "api": "./lib/drpy_libs/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "order_num": 78,
+            "ext": "./lib/多多追剧.js"
+        },
+
+
+{
+      "key": "csp_xml_爱坤",
+      "name": "📚七夏┃爱坤",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod","searchable": 1,
+      "quickSearch": 1,"filterable": 1,
+      "playurl": "json:https://www.ikdmjx.com/?url=",
+      "categories": [
+        "动作片",
+        "大陆剧",
+        "喜剧片",
+        "科幻片",
+        "恐怖片",
+        "爱情片",
+        "剧情片",
+        "战争片",
+        "纪录片",
+        "动漫电影",
+        "欧美剧",
+        "港澳剧",
+        "韩剧",
+        "台湾剧",
+        "日剧",
+        "海外剧",
+        "泰剧",
+        "体育",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺"]
+    },
+{
+      "key": "量子资源",
+      "name": "📚七夏┃量子",
+      "type": 1,
+      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "国产动漫",
+        "泰国剧",
+        "韩国剧",
+        "短剧",
+        "香港剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫",
+        "大陆综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "动作片",
+        "冒险片",
+        "爱情片",
+        "奇幻片",
+        "灾难片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "喜剧片"
+      ]
+    },
+
+{"key": "csp_xml_红牛","name": "📚七夏┃红妞","type": 1,"api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+"searchable": 1,"quickSearch": 1,"filterable": 1,"playurl": "json:https://uutb.centos.chat/jsonwjm.php/?url=","categories": ["短剧","邵氏电影","爽文短剧","动作片","国产剧","喜剧片","科幻片","恐怖片","爱情片","剧情片","战争片","纪录片","动漫电影","欧美剧","犯罪片","港澳剧","韩剧","泰剧","台湾剧","日剧","海外剧","其他片","悬疑片","奇幻片","动画片","体育赛事","国产动漫","日本动漫","欧美动漫","港台动漫","海外动漫","大陆综艺","港台综艺","日韩综艺","欧美综艺"]},
+
+{
+			"key": "索尼资源",
+			"name": "📚七夏┃索尼",
+			"type": 1,
+			"api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+			"categories": [
+				"动作片",
+				"喜剧片",
+				"爱情片",
+				"科幻片",
+				"恐怖片",
+				"剧情片",
+				"战争片",
+				"国产剧",
+				"欧美剧",
+				"韩剧",
+				"日剧",
+				"港剧",
+				"台剧",
+				"泰剧",
+				"海外剧",
+				"纪录片",
+				"大陆综艺",
+				"日韩综艺",
+				"港台综艺",
+				"欧美综艺",
+				"国产动漫",
+				"日韩动漫",
+				"欧美动漫",
+				"动画片",
+				"港台动漫",
+				"海外动漫",
+				"演唱会",
+				"体育赛事",
+				"篮球",
+				"足球",
+				"预告片",
+				"斯诺克",
+				"影视解说"
+			],
+			"searchable": 1,
+			"quickSearch": 1
+		},
+
+{ "key": "Ikanbot", "name": "📚七夏┃爱看", "type": 3, "api": "csp_Ikanbot", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1 , "ext":"https://v.aikanbot.com$$$proxy"},
+
+{
+      "key": "千神影院",
+      "name": "📚七夏┃千神",
+      "type": 3,
+      "api": "csp_AppYsV2",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.56aq.com/api.php/app/"
+    },
+
+{
+      "key": "河狸影视",
+      "name": "📚七夏┃河狸",
+      "type": 3,
+      "api": "csp_AppYsV2",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.heli888.cc/api.php/app/"
+    },
+
+{
+      "key": "追剧兔",
+      "name": "📚七夏┃剧兔",
+      "type": 3,
+      "api": "csp_AppYsV2",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.zjtu.tv/api.php/app/"
+    },
+
+{
+      "key": "鸭奈飞",
+      "name": "📚七夏┃鸭飞",
+      "type": 3,
+      "api": "csp_AppYsV2",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://yanetflix.me/api.php/app/"
+    },
+
+{
+	  "key":"映迷",
+	  "name":"📚七夏┃映迷",
+	  "type":1,
+	  "api":"https://www.inmi.app/api.php/provide/vod/",
+	  "playUrl":"",
+	  "searchable":1,
+	  "quickSearch":1
+	},
+
+
+{
+            "key": "567🎬",
+            "name": "📚七夏┃567",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "分类url": "https://www.567dyy.com/show/{cateId}--------{catePg}---.html",
+                "分类": "电影&电视剧&综艺&动漫",
+                "分类值": "1&2&3&4",
+                "公众号卫华正能量大爱学堂出品": ""
+            }
+        },
+
+{
+      "key":"天天",
+      "name":"📚七夏┃天天",
+      "type":3,
+      "api":"csp_TTian",
+      "playerType":1,
+      "ext": "http://op.ysdqjs.cn$$$null$$$1"
+    },
+
+{
+            "key": "九一影视",
+            "name": "📚七夏┃九一",
+            "type": 3,
+            "api": "csp_XBPQ",
+                 "ext": {
+                "主页url": "https://www.91o.cc/",
+                "简介": "简介：</span>&&<a",
+                "分类": "电影$1#连续剧$2#综艺$3#动漫$4#热门短剧$20",
+                "分类url": "https://www.91o.cc/index.php/vod/show/area/{area}/class/{class}/id/{cateId}/lang/{lang}/page/{catePg}/year/{year}.html"
+            }
+        },
+
+{
+      "key": "热之家",
+      "name": "📚七夏┃热之家",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": {
+        "分类": "电影$1#电视剧$2#动漫$4#综艺$5",
+        "分类url": "https://rebozj.pro/type/{cateId}.html"
+      }
+    },
+
+{
+      "key": "高清云影视",
+      "name": "📚七夏┃高清云",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "playerType": "2",
+      "api": "csp_XBPQ",
+      "ext": {
+        "请求头": "手机",
+        "站名": "高清云影视",
+        "主页url": "https://www.guangmaoshenye.com",
+        "分类url": "https://www.guangmaoshenye.com/show/{cateId}-{area}-{by}------{catePg}---{year}/[https://www.guangmaoshenye.com/gain/{cateId}/]",
+        "分类": "电视剧$dianshiju#动漫$dongman#综艺$zongyi#动画片$donghuapian#体育赛事$tiyushaishi"
+      }
+    },
+
+{
+	"key": "华人影院",
+	"name": "📚七夏┃华人",
+	"type": 3,
+	"api": "csp_XBPQ",
+	"ext": {
+		"分类url": "https://www.hdvod.cc/vod/filter/{cateId}-{area}-{by}-{class}-----{catePg}---{year}.html",
+		"分类": "电视剧$drama#电影$movie"
+	}
+       },
+
+{
+	"key": "csp_吃瓜影视",
+	"name": "📚七夏┃吃瓜",
+	"type": 3,
+	"api": "csp_XBPQ",
+	"ext": {
+		"站名": "吃瓜影视",
+		"主页url": "https://www.chiguafilm.com/",
+		"链接": "/index.php/vod/play/+/detail/&&.html+/sid/1/nid/1.html",
+		"分类": "电影$1#连续剧$2#综艺$3#动漫$4#普通$35",
+		"分类url": "https://www.chiguafilm.com/index.php/vod/show/area/{area}/by/time/id/{cateId}/page/{catePg}/year/{year}.html;;k"
+	}
+},
+
+
+
+{
+      "key": "csp_红狐狸影视",
+      "name": "📚七夏┃红狐",
+    "type": 3,"ua": "okhttp/3.15","api": "csp_XBPQ","ext": {"简介":"+line-height: 20px;\">&&</div>","分类url": "https://honghuli.com/fenlei/{cateId}.html","分类": "短剧$35#电影$1#连续剧$2#动漫$4#综艺$3"}},
+
+{"key": "高清资源网","name": "📚七夏┃高大上","type": 1,"api": "https://api.1080zyku.com/inc/apijson.php","searchable": 1,"quickSearch": 1,"filterable": 1,"playurl": "json:https://uutb.centos.chat/jsonwjm.php/?url=","categories":["短剧","邵氏电影","爽文短剧","动作片","国产剧","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","记录片","欧美剧","日本剧","泰国剧","韩国剧","台湾剧","香港剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫"]}, 
+
+{"key": "麻衣呀呼","name": "📚七夏┃麻衣","type": 3,"api": "csp_XBPQ","searchable": 1,"quickSearch": 1,"filterable": 1,"ext": "./lib/mayiyahu.json"},
+
+{"key":"爱其意","name":"📚七夏┃爱其意","type":3,"api":"./lib/drpy2.min.js","ext":"./lib/aiqiyi.js"},
+
+{"key":"游酷","name":"📚七夏┃游酷","type":3,"api":"./lib/drpy2.min.js","ext":"./lib/youku.js"},
+
+{"key":"企鹅","name":"📚七夏┃企鹅","type":3,"api":"./lib/drpy2.min.js","ext":"./lib/tengxun.js"},
+
+{"key":"芒果","name":"📚七夏┃芒果","type":3,"api":"./lib/drpy2.min.js","ext":"./lib/mangguo.js"},
+
+{"key":"搜狗","name":"📚七夏┃搜狗","type":3,"api":"./lib/drpy2.min.js","ext":"./lib/caigou.js"},
+
+{"key":"360","name":"📚七夏┃360影","type":3,"api":"csp_SP360","searchable":1,"quickSearch":1,"filterable":1,"changeable":0},
+
+{"key": "csp_Mp4Mov","name": "📚七夏┃Mp4电影","type": 3,"api": "csp_Mp4Mov","searchable": 1,"quickSearch": 1,"filterable": 1},
+
+{"key": "csp_New6v","name": "📚七夏┃新6V","type": 3,"api": "csp_New6v","searchable": 1,"quickSearch": 1,"filterable": 1,"ext":"https://www.xb6v.com"},
+ {"key":"csp_SeedHub","name":"📚七夏┃SeedHub","type":3,"api":"csp_SeedHub","searchable":1,"quickSearch":1,"filterable":1},
+
+{"key":"csp_KubaCL","name":"📚七夏┃酷吧电影","type":3,"api":"csp_KubaCL","searchable":1,"quickSearch":1,"filterable":1},
+
+{"key":"csp_MeijuMi","name":"📚七夏┃美剧迷","type":3,"api":"csp_MeijuMi","searchable":1,"quickSearch":1,"filterable":1},
+
+{"key":"csp_Xunlei8","name":"📚七夏┃迅雷吧","type":3,"api":"csp_Xunlei8","searchable":1,"quickSearch":1,"filterable":1},
+
+{"key": "土豆阿里","name":"📚七夏┃土豆阿里","type":3,"api":"csp_XYQHikerAL","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/土豆阿里.json"},
+
+{"key": "多多阿里","name":"📚七夏┃多多阿里","type":3,"api":"csp_XYQHikerAL","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/多多阿里.json"},
+
+{"key":"csp_AliPS","name":"📚七夏┃盘搜(搜索)","type":3,"api":"csp_AliPS","searchable":1,"quickSearch":1,"filterable":0,"ext":"http://127.0.0.1:9978/file/XYQTVBox/alitoken.txt"},
+
+{"key": "csp_XYQHiker_影搜","name":"📚七夏┃影搜(搜索)","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/影搜.json"},
+
+{"key":"csp_Upyunso","name":"📚七夏┃云搜(搜索)","type":3,"api":"csp_Upyunso","searchable":1,"quickSearch":1,"filterable":0,"ext":"http://127.0.0.1:9978/file/XYQTVBox/alitoken.txt"},
+
+{"key": "csp_XYQHikerAL_云盘资源","name":"📚七夏┃云盘(搜索)","type":3,"api":"csp_XYQHikerAL","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/云盘资源.json"},
+
+{"key":"push_agent","name":"📚七夏┃推送","type":3,"api":"csp_PushAgent","searchable":1,"quickSearch":1,"playerType": 1,
+"filterable":0,"ext":"http://127.0.0.1:9978/file/XYQTVBox/alitoken.txt"},
+
+{"key":"相声小品","name":"📚七夏┃相声小品","type":3,"api":"csp_Bili","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/Blixs.json"},
+
+{"key": "戏 曲" ,"name": "📚七夏┃国粹戏曲","type":3,"api":"csp_Bili","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/Blixq.json"},
+
+{"key":"演唱会","name":"📚七夏┃演唱会","type":3,"api":"csp_Bili","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/yanchanghui.txt"},
+
+
+{"key":"88js","name":"📚七夏┃88看球","type":3,"api":"./lib/drpy2.min.js","ext":"./lib/88看球.js","playerType": 1,"style":{"type":"list"},"searchable": 0,"quickSearch": 0,"changeable":0},
+
+{"key":"Jrsjs","name":"📚七夏┃Jrs球迷","type": 3,"api":"./lib/drpy2.min.js","ext":"./lib/jrk.js","playerType": 1,"style":{"type":"list"},"searchable": 0,"quickSearch": 0,"changeable":0},
+
+{"key": "js_310直播","name": "📚七夏┃三一","type": 3,"api": "./lib/drpy2.min.js", "searchable": 1,"playerType": 1,"quickSearch": 1,"filterable": 0,"ext": "./lib/310.js"},
+
+{"key": "csp_Yj1211","name": "📚七夏┃JustLive","type": 3,"api": "csp_Yj1211","playerType":1,"searchable": 1,"quickSearch": 1,"filterable": 1},
+
+{"key":"虎牙","name":"📚七夏┃虎牙","type":3,"api":"./lib/drpy_libs/drpy2.min.js","searchable":0,"quickSearch":0,"filterable":1,"ext":"./zbjs/虎牙.js"},
+
+{"key":"斗鱼","name":"📚七夏┃斗鱼","type":3,"api":"./lib/drpy_libs/drpy2.min.js","searchable":0,"quickSearch":0,"filterable":1,"ext":"./zbjs/斗鱼.js"},
+
+{"key":"兔小贝","name":"📚七夏┃儿童兔","type":3,"api":"./lib/drpy2.min.js","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/tuxiaobei.js"},
+
+{"key":"哔哩哔哩","name":"📚七夏┃哔哩大全","type":3,"api":"csp_Bili","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/Bili.json"},
+
+{"key":"哔哩","name":"📚七夏┃哔哩","type":3,"api":"./lib/drpy_libs/drpy2.min.js","searchable":0,"quickSearch":0,"filterable":1,"ext":"./zbjs/哔哩.js"},
+
+{"key":"csp_Bili短剧","name":"📚七夏┃哔哩短剧","type": 3,"api": "csp_Bili","searchable": 0,"quickSearch": 0,"filterable": 1,"ext":"./lib/Bili短剧.json"},
+
+ {
+            "key": "hipy_js_短剧TV网",
+            "name": "📚七夏┃短剧网",
+            "type": 3,
+            "api": "./lib/drpy_libs/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "order_num": 167,
+            "ext": "./lib/短剧TV网.js"
+        },
+
+{"key":"js_博看听书","name":"📚七夏┃听书博看","type":3,"api":"./lib/drpy2.min.js","changeable":0,"style":{"type":"rect","ratio":1},"ext":"./lib/bokan.js"},
+
+{"key":"js_六月听书","name":"📚七夏┃听书六月","type":3,"api":"./lib/drpy2.min.js","changeable":0,"style":{"type":"rect","ratio":1},"ext":"./lib/6yue.js"},
+
+{"key":"js_有声小说","name":"📚七夏┃听书有声","type":3,"api":"./lib/drpy2.min.js","changeable":0,"style":{"type":"rect","ratio":1},"ext":"./lib/yousheng.js"},
+
+		
+{"key": "DJ呦呦音乐网","name":"📚七夏┃DJ音乐","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/DJyyyyw.json"},
+
+{"key":"酷奇","name":"📚七夏┃酷奇MV","type": 3,"api":"./lib/drpy2.min.js","ext":"./lib/酷奇MV.js","style":{"type":"rect","ratio":1.597},"searchable": 0,"quickSearch": 0,"changeable":0},
+
+{"key":"MTV","name":"📚七夏┃明星MV","type":3,"api":"csp_Bili","style":{"type":"rect","ratio":1.597},"searchable":0,"quickSearch":0,"changeable":0,"ext":"./lib/MTV.json"},
+
+{"key":"学习园地","name":"📚七夏┃学习园地","type":3,"api":"csp_Bili","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/Blixt.json"},
+
+{"key":"学外语","name":"📚七夏┃学外语","type":3,"api":"csp_Bili","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/waiyu.json"},
+
+{
+      "key": "dr_兔小贝",
+      "name": "📚七夏┃启蒙",
+      "type": 3,
+      "api": "./lib/drpy_libs/drpy2.min.js",
+      "ext": "./lib/兔小贝.js",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "少儿教育",
+      "name": "📚七夏┃儿童",
+      "type": 3,
+      "api": "csp_Bili",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "./lib/少儿教育.json"
+    },
+    {
+      "key": "小学课堂",
+      "name": "📚七夏┃小学",
+      "type": 3,
+      "api": "csp_Bili",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "./lib/小学课堂.json"
+    },
+    {
+      "key": "初中课堂",
+      "name": "📚七夏┃初中",
+      "type": 3,
+      "api": "csp_Bili",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "./lib/初中课堂.json"
+    },
+    {
+      "key": "高中教育",
+      "name": "📚七夏┃高中",
+      "type": 3,
+      "api": "csp_Bili",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "./lib/高中课堂.json"
+    },
+
+ {"key":"Alist","name":"📚七夏┃网盘","type":3,"api":"csp_AList",    "parse_url": "","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"ext": "./lib/小雅.json"},
+        
+
+{
+      "key": "七夏文化",
+      "name": "七夏文化",
+      "type": 3,
+      "api": "csp_NanGua",
+      "playerType": 2,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.maolvys.com/"
+    }
+],
+    "parses": [
+{"name":"超级并发","type":3,"url":"Demo"},
+
+    	{
+    	"name":"a",
+    	"type":0,
+    	"url":"https://jx.xmflv.com/?url=","ext":{"header":{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36 Edg/110.0.1587.57"
+    	}}},           
+
+{"name":"秀探","type":0,"url":"https://jx.xmflv.com/?url="},
+ {"name":"-云解析-","type":0,"url":"https://jx.yparse.com/index.php?url=","ext":{"header":{"user-agent":"Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"}}},
+      {
+      "name": "svip",
+      "type": 1,
+      "url": "https://svip.cygc.xyz/api/?key=cygctest&url="
+    }   
+       
+    ], 
+"flags":["youku","qq","iqiyi","qiyi","letv","sohu","tudou","pptv","mgtv","wasu","bilibili","renrenmi"],
+    "rules":[
+        {"host":"www.iesdouyin.com","rule":["playwm/?video_id="]},
+        {"host":"www.ysgc.vip","rule":["getm3u8?url=http"]},
+        {"host":"v.douyin.com","rule":["playwm/?video_id="]},
+        {"host": "dyxs20.com","rule": [".m3u8"]},
+        {"host": "www.agemys.cc","rule": ["cdn-tos","obj/tos-cn"]},
+        {"host": "www.sharenice.net","rule": ["http.*?/play.{0,3}\\?[^url]{2,8}=.*","qianpailive.com","vid="]},
+        //非凡，量子，索尼，暴风
+        {"name":"暴风","hosts":["bfzy","bfbfvip"],"regex":["#EXTINF.*?\\s+.*?adjump.*?\\.ts\\s+"]},
+		{"name":"量子广告","hosts":["vip.lz","hd.lz",".cdnlz",".cdnlz*"],"regex":["#EXTINF.*?\\s+[a-z0-9]{18}\\.ts","[a-z0-9]{18}\\.ts\\s+","#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[a-z0-9]{18}\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY"]},
+		{"name":"非凡广告","hosts":["vip.ffzy","hd.ffzy",".ffzy*"],"regex":["#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[0-9]{11}[1-9]{2}.*?\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY","#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:5.033333,[\\s\\S]*?#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3.960000","#EXTINF.*?\\s+.*?1171.*?\\.ts\\s+"]},
+
+        {"name":"索尼","hosts":["suonizy"],"regex":["#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:1\\.000000,[\\s\\S]*?#EXT-X-DISCONTINUITY","#EXTINF.*?\\s+.*?p1ayer.*?\\.ts\\s+","#EXTINF.*?\\s+.*?\\/video\\/original.*?\\.ts\\s+"]},
+        {"name":"快看","hosts":["kuaikan"],"regex":["#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:5,[\\s\\S]*?#EXT-X-DISCONTINUITY","#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2\\.4,[\\s\\S]*?#EXT-X-DISCONTINUITY"]},
+        {"name":"海外看","hosts":["haiwaikan"],"regex":["10.0099","10.3333","16.0599","8.1748","10.85"]}
+    ],
+    "ijk":[
+        {"group":"软解码","options":[{"category":4,"name":"opensles","value":"0"},{"category":4,"name":"overlay-format","value":"842225234"},{"category":4,"name":"framedrop","value":"1"},{"category":4,"name":"soundtouch","value":"1"},{"category":4,"name":"start-on-prepared","value":"1"},{"category":1,"name":"http-detect-range-support","value":"0"},{"category":1,"name":"fflags","value":"fastseek"},{"category":2,"name":"skip_loop_filter","value":"48"},{"category":4,"name":"reconnect","value":"1"},{"category":4,"name":"enable-accurate-seek","value":"0"},{"category":4,"name":"mediacodec","value":"0"},{"category":4,"name":"mediacodec-auto-rotate","value":"0"},{"category":4,"name":"mediacodec-handle-resolution-change","value":"0"},{"category":4,"name":"mediacodec-hevc","value":"0"},{"category":1,"name":"dns_cache_timeout","value":"600000000"}]},
+        {"group":"硬解码","options":[{"category":4,"name":"opensles","value":"0"},{"category":4,"name":"overlay-format","value":"842225234"},{"category":4,"name":"framedrop","value":"1"},{"category":4,"name":"soundtouch","value":"1"},{"category":4,"name":"start-on-prepared","value":"1"},{"category":1,"name":"http-detect-range-support","value":"0"},{"category":1,"name":"fflags","value":"fastseek"},{"category":2,"name":"skip_loop_filter","value":"48"},{"category":4,"name":"reconnect","value":"1"},{"category":4,"name":"enable-accurate-seek","value":"0"},{"category":4,"name":"mediacodec","value":"1"},{"category":4,"name":"mediacodec-auto-rotate","value":"1"},{"category":4,"name":"mediacodec-handle-resolution-change","value":"1"},{"category":4,"name":"mediacodec-hevc","value":"1"},{"category":1,"name":"dns_cache_timeout","value":"600000000"}]}
+    ],
+    "ads":["mimg.0c1q0l.cn","www.googletagmanager.com","www.google-analytics.com","mc.usihnbcq.cn","mg.g1mm3d.cn","mscs.svaeuzh.cn","cnzz.hhttm.top","tp.vinuxhome.com","cnzz.mmstat.com","www.baihuillq.com","s23.cnzz.com","z3.cnzz.com","c.cnzz.com","stj.v1vo.top","z12.cnzz.com","img.mosflower.cn","tips.gamevvip.com","ehwe.yhdtns.com","xdn.cqqc3.com","www.jixunkyy.cn","sp.chemacid.cn","hm.baidu.com","s9.cnzz.com","z6.cnzz.com","um.cavuc.com","mav.mavuz.com","wofwk.aoidf3.com","z5.cnzz.com","xc.hubeijieshikj.cn","tj.tianwenhu.com","xg.gars57.cn","k.jinxiuzhilv.com","cdn.bootcss.com","ppl.xunzhuo123.com","xomk.jiangjunmh.top","img.xunzhuo123.com","z1.cnzz.com","s13.cnzz.com","xg.huataisangao.cn","z7.cnzz.com","xg.huataisangao.cn","z2.cnzz.com","s96.cnzz.com","q11.cnzz.com","thy.dacedsfa.cn","xg.whsbpw.cn","s19.cnzz.com","z8.cnzz.com","s4.cnzz.com","f5w.as12df.top","ae01.alicdn.com","www.92424.cn","k.wudejia.com","vivovip.mmszxc.top","qiu.xixiqiu.com","cdnjs.hnfenxun.com","cms.qdwght.com","api.htpan.net"]
+}

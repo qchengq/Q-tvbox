@@ -1,0 +1,16 @@
+{
+  "storeHouse": [
+    {
+      "sourceName": "匿名单仓",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/3cf497015dbb.json"
+    },
+    {
+      "sourceName": "游魂单仓",
+      "sourceUrl": "https://www.iyouhun.com/tv/dc"
+    },
+    {
+      "sourceName": "无名单仓",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/ce0d4459da65.json"
+    }
+  ]
+}

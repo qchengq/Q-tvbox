@@ -1,0 +1,40 @@
+{
+  "urls": [
+    {
+      "name": "肥猫",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/b4869f1388c9.json"
+    },
+    {
+      "name": "王二小",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/1f9f3a89ab48.json"
+    },
+    {
+      "name": "老刘备",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/53c247439ba1.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/43fd25b08850.json"
+    },
+    {
+      "name": "讴歌",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/37013d4cca16.json"
+    },
+    {
+      "name": "4K小盒子",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/fc7e1918b254.json"
+    },
+    {
+      "name": "小盒子单仓",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/13613a727833.json"
+    },
+    {
+      "name": "拾光多仓",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/e9d2b28e6dc8.json"
+    },
+    {
+      "name": "挺好分享多仓",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/983490b5bcb0.json"
+    }
+  ]
+}

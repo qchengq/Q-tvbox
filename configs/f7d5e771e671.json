@@ -1,0 +1,134 @@
+{
+  "storeHouse": [
+    {
+      "sourceName": "🐯牛虎(22条精品线)🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/cab2d216aee5.json"
+    },
+    {
+      "sourceName": "💚影视仓官方多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/2ec885d8d3ed.json"
+    },
+    {
+      "sourceName": "💛小盒子精品多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/76175135efab.json"
+    },
+    {
+      "sourceName": "💜光影聚合多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/24973f337d31.json"
+    },
+    {
+      "sourceName": "🧡游魂精品多仓🍭",
+      "sourceUrl": "https://www.iyouhun.com/tv/dc"
+    },
+    {
+      "sourceName": "🧡EasyTV精选多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8250a6902bc8.json"
+    },
+    {
+      "sourceName": "💛拾光精选多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/3b3d427d4db1.json"
+    },
+    {
+      "sourceName": "💙威龙影视多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/debc380d6ebf.json"
+    },
+    {
+      "sourceName": "💜云星聚合多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8e1e66f732bf.json"
+    },
+    {
+      "sourceName": "💚小微精选多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/5470761ab513.json"
+    },
+    {
+      "sourceName": "💛刘备综合多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/e4923c108e32.json"
+    },
+    {
+      "sourceName": "💙新微精选多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/462efe3259ea.json"
+    },
+    {
+      "sourceName": "💜Kstore精选多仓🍭",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8a095c194d02.json"
+    },
+    {
+      "sourceName": "🚀推荐单仓链接 [在线]",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/5ebd69bc3c19.json"
+    },
+    {
+      "sourceName": "🚀niuber_tvbox_源 [在线]",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/539fb1bd16f9.json"
+    },
+    {
+      "sourceName": "🚀60. 多多应用多仓接口 [在线]",
+      "sourceUrl": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/da8685744b25.json"
+    }
+  ],
+  "urls": [
+    {
+      "name": "🐯牛虎(22条精品线)🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/cab2d216aee5.json"
+    },
+    {
+      "name": "💚影视仓官方多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/2ec885d8d3ed.json"
+    },
+    {
+      "name": "💛小盒子精品多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/76175135efab.json"
+    },
+    {
+      "name": "💜光影聚合多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/24973f337d31.json"
+    },
+    {
+      "name": "🧡游魂精品多仓🍭",
+      "url": "https://www.iyouhun.com/tv/dc"
+    },
+    {
+      "name": "🧡EasyTV精选多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8250a6902bc8.json"
+    },
+    {
+      "name": "💛拾光精选多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/3b3d427d4db1.json"
+    },
+    {
+      "name": "💙威龙影视多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/debc380d6ebf.json"
+    },
+    {
+      "name": "💜云星聚合多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8e1e66f732bf.json"
+    },
+    {
+      "name": "💚小微精选多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/5470761ab513.json"
+    },
+    {
+      "name": "💛刘备综合多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/e4923c108e32.json"
+    },
+    {
+      "name": "💙新微精选多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/462efe3259ea.json"
+    },
+    {
+      "name": "💜Kstore精选多仓🍭",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8a095c194d02.json"
+    },
+    {
+      "name": "🚀推荐单仓链接 [在线]",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/5ebd69bc3c19.json"
+    },
+    {
+      "name": "🚀niuber_tvbox_源 [在线]",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/539fb1bd16f9.json"
+    },
+    {
+      "name": "🚀60. 多多应用多仓接口 [在线]",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/da8685744b25.json"
+    }
+  ]
+}
