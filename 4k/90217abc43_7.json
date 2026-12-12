@@ -1,0 +1,303 @@
+{
+ "spider": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/spiders/c87d8776d78c.jar;md5;c0bcd1d11086ff61fec8b850e7a3196a",
+ "wallpaper": "http://我不是.肥猫.live/ppic/feimao.php",
+ "sites": [
+  {
+   "key": "csp_Xb6v",
+   "name": "[4K] 6V磁力影视",
+   "type": 3,
+   "api": "csp_Xb6v",
+   "playerType": "2"
+  },
+  {
+   "key": "alist",
+   "name": "[4K] 小鸭网盘",
+   "type": 3,
+   "api": "csp_AList",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "./json/alist.json"
+  },
+  {
+   "key": "七夜",
+   "name": "[4K] 七夜网盘",
+   "type": 3,
+   "api": "csp_Dovx",
+   "ext": "./txt/token.txt"
+  },
+  {
+   "key": "csp_Pansou",
+   "name": "[4K] 盘搜网盘",
+   "type": 3,
+   "api": "csp_Pansou",
+   "ext": "./txt/token.txt"
+  },
+  {
+   "key": "csp_PanSearch",
+   "name": "[4K] 盘搜网盘2",
+   "type": 3,
+   "api": "csp_PanSearch",
+   "ext": "./txt/token.txt"
+  },
+  {
+   "key": "csp_UpYun",
+   "name": "[4K] Up搜网盘",
+   "type": 3,
+   "api": "csp_UpYun",
+   "timeout": 30,
+   "changeable": 0,
+   "ext": "./txt/token.txt"
+  },
+  {
+   "key": "csp_XiaoZhiTiao",
+   "name": "[4K] 纸条网盘",
+   "type": 3,
+   "api": "csp_XiaoZhiTiao",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "./txt/token.txt"
+  }
+ ],
+ "parses": [
+  {
+   "name": "Json聚合",
+   "type": 3,
+   "url": "Demo"
+  },
+  {
+   "name": "Web聚合",
+   "type": 3,
+   "url": "Web"
+  },
+  {
+   "name": "公众号：肥猫宝贝",
+   "type": 1,
+   "url": "http://json.84jia.com/home/api?type=ys&uid=335253&key=demprsyzBMQRVY0234&url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "tucheng",
+     "sohu",
+     "搜狐",
+     "letv",
+     "乐视",
+     "mgtv",
+     "芒果",
+     "tnmb",
+     "seven",
+     "yzm",
+     "aliyun",
+     "RJuMao",
+     "bilibili",
+     "1905",
+     "xinvip",
+     "XAL",
+     "qiqi",
+     "XALS",
+     "YuMi-vip"
+    ]
+   }
+  },
+  {
+   "name": "肥猫最可爱",
+   "type": 1,
+   "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/jx.php?id=2&url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "tucheng",
+     "sohu",
+     "搜狐",
+     "letv",
+     "乐视",
+     "mgtv",
+     "芒果",
+     "tnmb",
+     "seven",
+     "yzm",
+     "aliyun",
+     "RJuMao",
+     "bilibili",
+     "1905",
+     "xinvip",
+     "XAL",
+     "qiqi",
+     "XALS",
+     "YuMi-vip"
+    ]
+   }
+  }
+ ],
+ "lives": [
+  {
+   "name": "TVLives",
+   "type": 0,
+   "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives_v2.txt",
+   "ua": "okhttp/3.15",
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "TVLives(备)",
+   "type": 0,
+   "url": "https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/TVLivesBackup.txt",
+   "ua": "okhttp/3.15",
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "备选直播源",
+   "type": 0,
+   "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/TVLivesBackup.txt",
+   "ua": "okhttp/3.15",
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}"
+  }
+ ],
+ "rules": [
+  {
+   "name": "♻️非凡",
+   "hosts": [
+    "ffzy"
+   ],
+   "regex": [
+    "25.0666",
+    "25.08",
+    "20.52"
+   ]
+  },
+  {
+   "name": "♻️量子",
+   "hosts": [
+    "lz"
+   ],
+   "regex": [
+    "18.5333",
+    "19.52"
+   ]
+  },
+  {
+   "name": "♻️乐视",
+   "hosts": [
+    "leshiyun"
+   ],
+   "regex": [
+    "15.92"
+   ]
+  },
+  {
+   "name": "♻️优质",
+   "hosts": [
+    "yzzy"
+   ],
+   "regex": [
+    "19.52",
+    "19.13"
+   ]
+  },
+  {
+   "name": "♻️YQK",
+   "hosts": [
+    "ydd"
+   ],
+   "regex": [
+    "18.4",
+    "15.1666",
+    "16.5333"
+   ]
+  },
+  {
+   "name": "♻️快看",
+   "hosts": [
+    "kuaikan"
+   ],
+   "regex": [
+    "20.123",
+    "20.167"
+   ]
+  },
+  {
+   "name": "♻️索尼",
+   "hosts": [
+    "suonizy"
+   ],
+   "regex": [
+    "16.3333",
+    "15.1666",
+    "15.2666",
+    "#EXTINF.*?\\s+.*?original.*?\\.ts\\s+"
+   ]
+  },
+  {
+   "name": "♻️暴风",
+   "hosts": [
+    "bf"
+   ],
+   "regex": [
+    "#EXTINF.*?\\s+.*?adjump.*?\\.ts\\s+"
+   ]
+  },
+  {
+   "name": "♻️蜗牛",
+   "hosts": [
+    "vip.123pan.cn",
+    "rescdn.wuxivlog.cn"
+   ],
+   "regex": [
+    "#EXT-X-DISCONTINUITY[\\s\\S]+?#EXT-X-DISCONTINUITY"
+   ]
+  },
+  {
+   "name": "农民嗅探",
+   "hosts": [
+    "toutiaovod.com"
+   ],
+   "regex": [
+    "video/tos/cn"
+   ]
+  },
+  {
+   "name": "hs",
+   "hosts": [
+    "huoshan.com"
+   ],
+   "regex": [
+    "item_id="
+   ]
+  },
+  {
+   "name": "dy",
+   "hosts": [
+    "douyin.com"
+   ],
+   "regex": [
+    "is_play_url="
+   ]
+  },
+  {
+   "name": "cl",
+   "hosts": [
+    "magnet"
+   ],
+   "regex": [
+    "最 新",
+    "直 播",
+    "更 新"
+   ]
+  }
+ ],
+ "comment": "4K精选 | 源:肥猫宝贝 | 4K线路7条(真4K标志7条)"
+}
