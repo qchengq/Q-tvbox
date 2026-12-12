@@ -1,0 +1,161 @@
+{
+  "comment": "4K专线 - 从149份配置抽取的4K/HDR/原盘/网盘线路，按解析器分组，共39仓",
+  "urls": [
+    {
+      "name": "📺4K聚合｜潇洒单仓pro（106条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/b031e27914_106.json"
+    },
+    {
+      "name": "🔥真4K｜影视·单仓 clunPG（79 站，网盘为主）（48条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/2cf4f27198_48.json"
+    },
+    {
+      "name": "🔥真4K｜摸鱼儿（43条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/5c69fd47a4_43.json"
+    },
+    {
+      "name": "🔥真4K｜高天流云（33条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/14535a6a95_33.json"
+    },
+    {
+      "name": "🔥真4K｜PG线路（17条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/dd47616b9d_17.json"
+    },
+    {
+      "name": "🔥真4K｜影视·单仓 时光 svip（约 246 站，维护（16条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/86406af643_16.json"
+    },
+    {
+      "name": "🔥真4K｜东篱接口【apkck.top】（16条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/8233b8a583_16.json"
+    },
+    {
+      "name": "📺4K聚合｜YiMing主配置（81条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/10b4f037f6_81.json"
+    },
+    {
+      "name": "🔥真4K｜宝盒接口【apkck.top】（15条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/6afb1eede5_15.json"
+    },
+    {
+      "name": "📺4K聚合｜牛虎主力单仓（67条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/5b9ed3c859_67.json"
+    },
+    {
+      "name": "🔥真4K｜老刘备（11条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/7126d3045f_11.json"
+    },
+    {
+      "name": "🔥真4K｜dxawi（9条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/d4c9f8dcb9_9.json"
+    },
+    {
+      "name": "📺4K聚合｜影视·单仓 jsm 全家桶（162 站）（28条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/1f130e147e_28.json"
+    },
+    {
+      "name": "📺4K聚合｜潇洒线路 优质备用 [在线]（28条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/d1caadfb05_28.json"
+    },
+    {
+      "name": "📺4K聚合｜道长线路 DRPY旗舰 [在线]（28条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/f9a35d9f82_28.json"
+    },
+    {
+      "name": "📺4K聚合｜潇洒线路（26条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/252695cfff_26.json"
+    },
+    {
+      "name": "🔥真4K｜L佬 接口【apkck.top】（9条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/b3b9cb2dbe_9.json"
+    },
+    {
+      "name": "🔥真4K｜肥猫宝贝（7条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/90217abc43_7.json"
+    },
+    {
+      "name": "📺4K聚合｜林中小屋（19条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/f09378ae6b_19.json"
+    },
+    {
+      "name": "📺4K聚合｜讴歌线路（16条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/df360359fa_16.json"
+    },
+    {
+      "name": "📺4K聚合｜摸鱼接口【apkck.top】（42条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/f9605c2505_42.json"
+    },
+    {
+      "name": "📺4K聚合｜业余（8条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/d79ab8378e_8.json"
+    },
+    {
+      "name": "🔥真4K｜影视·单仓 健康家用（64 站）（6条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/f0c1de1c1c_6.json"
+    },
+    {
+      "name": "🔥真4K｜XYQ 接口【apkck.top】（5条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/53a9167cd8_5.json"
+    },
+    {
+      "name": "📺4K聚合｜嗷呜（18条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/d6bfe6b6aa_18.json"
+    },
+    {
+      "name": "📺4K聚合｜4K小盒子（7条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/89ba3c0b2b_7.json"
+    },
+    {
+      "name": "🔥真4K｜七夏（5条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/25aa461a66_5.json"
+    },
+    {
+      "name": "🔥真4K｜心魔线路 极速专线 [在线]（4条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/b52c0e9198_4.json"
+    },
+    {
+      "name": "🔥真4K｜荷城茶秀(备用)（3条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/98593f389b_3.json"
+    },
+    {
+      "name": "🔥真4K｜肥猫（3条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/19b5faa73d_3.json"
+    },
+    {
+      "name": "🔥真4K｜小米接口【apkck.top】（3条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/b498df235e_3.json"
+    },
+    {
+      "name": "📺4K聚合｜道长（4条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/e8bb2bc006_4.json"
+    },
+    {
+      "name": "📺4K聚合｜科技长青（6条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/fbaea27a5a_6.json"
+    },
+    {
+      "name": "📺4K聚合｜饭太线路（5条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/4f3e58fae1_5.json"
+    },
+    {
+      "name": "📺4K聚合｜小米线路（4条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/76e1177066_4.json"
+    },
+    {
+      "name": "📺4K聚合｜裤佬接口【apkck.top】（4条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/47d43ff9b4_4.json"
+    },
+    {
+      "name": "📺4K聚合｜小凯在线（4条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/bc69ca1a53_4.json"
+    },
+    {
+      "name": "📺4K聚合｜茄子库（9条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/d634495ff3_9.json"
+    },
+    {
+      "name": "📺4K聚合｜二月红（9条）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/4k/c346cb73fe_9.json"
+    }
+  ]
+}
