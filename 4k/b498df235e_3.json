@@ -1,0 +1,169 @@
+{
+ "spider": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/spiders/f7d91fc4f4b9.png;md5;1f8fd0bc12f3ee5737310113da823d8d",
+ "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
+ "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
+ "lives": [
+  {
+   "name": "📡央视频",
+   "url": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8066.0 Safari/537.36",
+   "click": "(function(){var n=0,t=setInterval(function(){var e=document.querySelector('.c-container'),v=e&&e.__vue__;if(v&&typeof v.onInitPlayVideo==='function'){clearInterval(t);v.onInitPlayVideo();}else if(++n>50)clearInterval(t);},200);})()",
+   "epg": "http://epg.51zmt.top:8000/e.xml",
+   "logo": "https://tb.zbds.top/logo/{name}.png",
+   "timeout": 7
+  }
+ ],
+ "sites": [
+  {
+   "key": "config",
+   "name": "[4K] 网盘授权扫码",
+   "type": 3,
+   "api": "csp_PanConfig",
+   "searchable": 0,
+   "ext": {
+    "danmu": true
+   }
+  },
+  {
+   "key": "HJZhenCai",
+   "name": "[4K] 花卷网盘不卡4K",
+   "type": 3,
+   "api": "csp_HJZhenCai",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": {
+    "site_urls": [
+     "https://www.hjzhencai.top",
+     "https://www.panhuajuan.cc",
+     "https://www.aihuajuan.top"
+    ],
+    "danmu": true,
+    "danmu_api": "https://dm.211.li/nonay"
+   }
+  },
+  {
+   "key": "csp_Wogg",
+   "name": "[4K] 玩偶网盘不卡4K",
+   "type": 3,
+   "api": "csp_Gege",
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 15,
+   "changeable": 0,
+   "ext": "ewogICJzaXRlX3VybHMiOiBbCiAgICAiaHR0cHM6Ly93d3cud29nZy5saXZlIiwKICAgICJodHRwczovL3dvZ2dwYW4uMzMzMjMyLnh5ei8iLAogICAgImh0dHBzOi8vd3d3LndvZ2cubmV0IgogIF0sCiAgInRva2VuIjogIiIsCiAgInVjQ29va2llIjogIiIsCiAgInF1YXJrQ29va2llIjogIiIKfQ=="
+  }
+ ],
+ "parses": [
+  {
+   "name": "聚合",
+   "type": 3,
+   "url": "Demo"
+  },
+  {
+   "name": "影视",
+   "type": 3,
+   "url": "影视"
+  },
+  {
+   "name": "牛牛",
+   "type": 1,
+   "url": "",
+   "ext": {
+    "flag": [
+     "QD4K",
+     "iyf",
+     "duanju",
+     "gzcj",
+     "GTV",
+     "GZYS",
+     "weggz",
+     "Ace"
+    ],
+    "header": {
+     "User-Agent": "okhttp/4.9.1"
+    }
+   }
+  },
+  {
+   "name": "夜幕",
+   "type": 0,
+   "url": ""
+  }
+ ],
+ "rules": [
+  {
+   "name": "农民",
+   "hosts": [
+    "toutiaovod.com"
+   ],
+   "regex": [
+    "video/tos/cn"
+   ]
+  },
+  {
+   "name": "火山",
+   "hosts": [
+    "huoshan.com"
+   ],
+   "regex": [
+    "item_id="
+   ]
+  },
+  {
+   "name": "抖音",
+   "hosts": [
+    "douyin.com"
+   ],
+   "regex": [
+    "is_play_url="
+   ]
+  },
+  {
+   "name": "磁力",
+   "hosts": [
+    "magnet"
+   ],
+   "regex": [
+    "更多",
+    "请访问",
+    "example",
+    "社 區",
+    "x u u",
+    "直 播",
+    "更 新",
+    "社 区",
+    "有趣",
+    "有 趣",
+    "英皇体育",
+    "全中文AV在线",
+    "澳门皇冠赌场",
+    "哥哥快来",
+    "美女荷官",
+    "裸聊",
+    "新片首发",
+    "UUE29"
+   ]
+  },
+  {
+   "name": "饭团",
+   "hosts": [
+    "dadagui",
+    "freeok"
+   ],
+   "script": [
+    "document.querySelector(\"#playleftiframe\").contentWindow.document.querySelector(\"#start\").click();"
+   ]
+  },
+  {
+   "name": "毛驴",
+   "hosts": [
+    "www.maolvys.com"
+   ],
+   "script": [
+    "document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()"
+   ]
+  }
+ ],
+ "comment": "4K精选 | 源:小米接口【apkck.top】 | 4K线路3条(真4K标志3条)"
+}
