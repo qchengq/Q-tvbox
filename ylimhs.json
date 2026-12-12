@@ -1,0 +1,442 @@
+{
+  "urls": [
+    {
+      "name": "⭐老刘备（234站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/14ab3e9e1e71.json"
+    },
+    {
+      "name": "⭐YiMing主配置（219站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/a24f3c2d1e0b.json"
+    },
+    {
+      "name": "⭐牛虎主力单仓（196站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/d93cfb9a0089.json"
+    },
+    {
+      "name": "⭐嗷呜（86站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/a47397e2e811.json"
+    },
+    {
+      "name": "⭐小马（62站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/5e80e97808a3.json"
+    },
+    {
+      "name": "⭐小盒子单仓（54站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/2f1a8b8cfacd.json"
+    },
+    {
+      "name": "⭐4K小盒子（53站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/eb2a4fe312b0.json"
+    },
+    {
+      "name": "📦wzh自用多仓（64仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/bcb6f1ccd998.json"
+    },
+    {
+      "name": "📦拾光精选多仓🍭（56仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/3b3d427d4db1.json"
+    },
+    {
+      "name": "📦拾光多仓（54仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/e9d2b28e6dc8.json"
+    },
+    {
+      "name": "📦niuber_tvbox_源 [在线]（53仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/539fb1bd16f9.json"
+    },
+    {
+      "name": "📦🍈自用仓库（48仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8c1ce427e39c.json"
+    },
+    {
+      "name": "📦60. 多多应用多仓接口 [在线]（44仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/da8685744b25.json"
+    },
+    {
+      "name": "📦挺好多仓（32仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/1da307c2ba90.json"
+    },
+    {
+      "name": "📦威龙影视多仓🍭（28仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/debc380d6ebf.json"
+    },
+    {
+      "name": "📦YiMing分类版（27仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/116215dfb1a7.json"
+    },
+    {
+      "name": "📦🐯牛虎(22条精品线)🍭（22仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/cab2d216aee5.json"
+    },
+    {
+      "name": "📦joelee全量去重（21仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/54c2bf6befd7.json"
+    },
+    {
+      "name": "📦云星聚合多仓🍭（19仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8e1e66f732bf.json"
+    },
+    {
+      "name": "📦小盒子精品多仓🍭（18仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/76175135efab.json"
+    },
+    {
+      "name": "📦无名单仓（16仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/ce0d4459da65.json"
+    },
+    {
+      "name": "📦牛虎精选多仓（16仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/f7d5e771e671.json"
+    },
+    {
+      "name": "📦小微精选多仓🍭（16仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/5470761ab513.json"
+    },
+    {
+      "name": "📦影视仓官方多仓🍭（15仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/2ec885d8d3ed.json"
+    },
+    {
+      "name": "📦推荐单仓链接 [在线]（14仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/5ebd69bc3c19.json"
+    },
+    {
+      "name": "📦EasyTV精选多仓🍭（12仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8250a6902bc8.json"
+    },
+    {
+      "name": "📦无邪聚合仓🍭聚合全网🍭（11仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/94ffef269c8f.json"
+    },
+    {
+      "name": "📦刘备综合多仓🍭（11仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/e4923c108e32.json"
+    },
+    {
+      "name": "📦无邪优选仓🍭热门推荐🍭（10仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/e892580ca3c5.json"
+    },
+    {
+      "name": "📦Lightconer多仓（9仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/30dc71fc4dae.json"
+    },
+    {
+      "name": "📦直播·多仓｜MyTV（直播+影视，每日自动更新）（9仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/b29c48269bfe.json"
+    },
+    {
+      "name": "📦新微精选多仓🍭（3仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/462efe3259ea.json"
+    },
+    {
+      "name": "📦Kstore精选多仓🍭（3仓）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8a095c194d02.json"
+    },
+    {
+      "name": "🎬高天流云（298站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/16ec63a3d018.json"
+    },
+    {
+      "name": "🎬影视·单仓｜时光 svip（约 246 站，维护存疑（246站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/ca2d82516a9b.json"
+    },
+    {
+      "name": "🎬🌟道长（230站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8baa4624d6b6.json"
+    },
+    {
+      "name": "🎬业余（193站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/ef458f5ceded.json"
+    },
+    {
+      "name": "🎬你懂的（190站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/1b59c8b4ca29.json"
+    },
+    {
+      "name": "🎬🌵网友分享（171站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/294ded3bbac2.json"
+    },
+    {
+      "name": "🎬分享者（168站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/12d97eb8ff93.json"
+    },
+    {
+      "name": "🎬影视·单仓｜jsm 全家桶（162 站）（162站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/f79f531bf36e.json"
+    },
+    {
+      "name": "🎬👿心魔线路 ┃ 极速专线 [在线]（151站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/a143e112184f.json"
+    },
+    {
+      "name": "🎬🌟潇洒单仓pro（125站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/034df4d3cc07.json"
+    },
+    {
+      "name": "🎬七夏（125站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/ecf20577d786.json"
+    },
+    {
+      "name": "🎬EasyTV主力（124站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/fe2bc4784c81.json"
+    },
+    {
+      "name": "🎬XYQ 接口【apkck.top】（124站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/1e002aa18ad7.json"
+    },
+    {
+      "name": "🎬🎬潇洒线路🎬（116站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/8cf2e9a94fa4.json"
+    },
+    {
+      "name": "🎬🌟潇洒线路 ┃ 优质备用 [在线]（114站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/7fa286deb2b2.json"
+    },
+    {
+      "name": "🎬🐟摸鱼儿🐟（114站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/56ab7117a643.json"
+    },
+    {
+      "name": "🎬讴歌💜线路（107站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/be07aea1beee.json"
+    },
+    {
+      "name": "🎬摸鱼（107站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/60c61048944d.json"
+    },
+    {
+      "name": "🎬摸鱼接口【apkck.top】（104站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/db29232226ae.json"
+    },
+    {
+      "name": "🎬菜妮丝2（104站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/2b55a15c5932.json"
+    },
+    {
+      "name": "🎬影视·单仓｜clun（101 站，无网盘标记）（101站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/2ed2460da5a6.json"
+    },
+    {
+      "name": "🎬影视·主力单仓｜王二小 newwex（jar 202（98站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/d4d42756f622.json"
+    },
+    {
+      "name": "🎬神仙（94站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/187c42cc3343.json"
+    },
+    {
+      "name": "🎬东篱接口【apkck.top】（93站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/91aec88a3697.json"
+    },
+    {
+      "name": "🎬裤佬接口【apkck.top】（85站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/c822bbb402c0.json"
+    },
+    {
+      "name": "🎬影视·单仓｜clunPG（79 站，网盘为主）（79站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/b148967dda77.json"
+    },
+    {
+      "name": "🎬南风3（78站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/0fa25efc574c.json"
+    },
+    {
+      "name": "🎬宝盒接口【apkck.top】（77站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/b4a50fd38e78.json"
+    },
+    {
+      "name": "🎬月光📚在线（77站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/0f2b640d70d3.json"
+    },
+    {
+      "name": "🎬OK杰克（76站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/a56b7845eedc.json"
+    },
+    {
+      "name": "🎬⚪PG⚪（74站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/e53315328016.json"
+    },
+    {
+      "name": "🎬❤️科技长青（72站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/b4097b9f7cac.json"
+    },
+    {
+      "name": "🎬荷城茶秀(备用)（72站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/876a354e7ef3.json"
+    },
+    {
+      "name": "🎬🐼肥猫宝贝🐼（69站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/89a9fb56c7f1.json"
+    },
+    {
+      "name": "🎬荷城茶秀（68站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/73b2c30b9134.json"
+    },
+    {
+      "name": "🎬🍎PG线路🍎（64站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/b1a78e75c210.json"
+    },
+    {
+      "name": "🎬影视·单仓｜健康家用（64 站）（64站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/6b4b3302b8e0.json"
+    },
+    {
+      "name": "🎬肥猫(临时)（61站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/e8a7baf97400.json"
+    },
+    {
+      "name": "🎬小伟（59站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/95ec94de750e.json"
+    },
+    {
+      "name": "🎬饭太💜线路（57站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/54f066a805d5.json"
+    },
+    {
+      "name": "🎬🍚饭太硬🍚（56站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/43d7c2140ebe.json"
+    },
+    {
+      "name": "🎬菜妮💜线路（55站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/097a239f911d.json"
+    },
+    {
+      "name": "🎬小盒子线 ┃ 精品多线 [在线]（53站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/86556da1dea7.json"
+    },
+    {
+      "name": "🎬11-高天流云 XYQ（49站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/fdbb06da2664.json"
+    },
+    {
+      "name": "🎬dxawi（48站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/2ff510747c2e.json"
+    },
+    {
+      "name": "🎬影视·单仓｜挺好（48 站）（48站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/56bbe5f5b19c.json"
+    },
+    {
+      "name": "🎬香雅情（48站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/ea5250991950.json"
+    },
+    {
+      "name": "🎬小米接口【apkck.top】（47站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/14353e73f2ab.json"
+    },
+    {
+      "name": "🎬荷城茶秀3（46站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/dc70d9d65aab.json"
+    },
+    {
+      "name": "🎬L佬 接口【apkck.top】（45站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/baf4e45af9e1.json"
+    },
+    {
+      "name": "🎬环宇轩（44站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/3d1d7ff061bb.json"
+    },
+    {
+      "name": "🎬肥猫（40站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/b4869f1388c9.json"
+    },
+    {
+      "name": "🎬🌟fongmi（36站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/71af0ac9ffc2.json"
+    },
+    {
+      "name": "🎬小米2（36站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/2c5a98be2076.json"
+    },
+    {
+      "name": "🎬🌾小米线路🌾（35站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/e6bef95e7b19.json"
+    },
+    {
+      "name": "🎬短剧2（35站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/a97d860e41b9.json"
+    },
+    {
+      "name": "🎬二月红（34站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/7d1afd7dd321.json"
+    },
+    {
+      "name": "🎬林中小屋（33站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/64ff5e0c420a.json"
+    },
+    {
+      "name": "🎬高天流云（33站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/29ec00b78115.json"
+    },
+    {
+      "name": "🎬🎬FongMI线路🎬（33站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/1dd24c5c31c7.json"
+    },
+    {
+      "name": "🎬茄子库（33站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/d0d12b72d2dc.json"
+    },
+    {
+      "name": "🎬影视·单仓｜clun张佬（30 站）（30站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/0e2852773e92.json"
+    },
+    {
+      "name": "🎬小凯📚在线（28站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/b143085651c0.json"
+    },
+    {
+      "name": "🎬🕊鸟叔4K🕊（28站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/2f9734fe3fbe.json"
+    },
+    {
+      "name": "🎬动漫（27站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/74144ea863d5.json"
+    },
+    {
+      "name": "🎬周J线路 ┃ 备用维护 [在线]（26站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/042afd4d2780.json"
+    },
+    {
+      "name": "🎬俊于（24站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/da03bfcefdbe.json"
+    },
+    {
+      "name": "🎬💣王炸资源💣（24站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/48e8f5542a35.json"
+    },
+    {
+      "name": "🎬软件哥哥（21站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/58da0961f9d8.json"
+    },
+    {
+      "name": "🎬请勿贩卖📚在线（19站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/757955254e31.json"
+    },
+    {
+      "name": "🎬🌱南瓜（16站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/b402356986d7.json"
+    },
+    {
+      "name": "🎬讴歌（12站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/37013d4cca16.json"
+    },
+    {
+      "name": "🎬❤️iptv365（4站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/c9c2b1efebce.json"
+    },
+    {
+      "name": "🎬网盘📚拾光仓库（4站）",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/3f576def68f6.json"
+    },
+    {
+      "name": "📺Lightconer直播",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/709008a564ac.json"
+    },
+    {
+      "name": "📺牛虎直播(m3u txt)",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/6ef791eabaaa.txt"
+    }
+  ],
+  "wallpaper": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1920",
+  "comment": "我的源 v2 · 2026-12-12 重新测活 · 109条（单仓81/多仓26/直播2）"
+}
