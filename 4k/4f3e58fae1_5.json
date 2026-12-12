@@ -1,0 +1,170 @@
+{
+ "spider": "./af3693c54efdb287866bcf0349f605c1.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c",
+ "wallpaper": "https://深色壁纸.xxooo.cf/",
+ "sites": [
+  {
+   "key": "玩偶",
+   "name": "[4K] 玩偶哥哥4K弹幕",
+   "type": 3,
+   "api": "csp_WoGGGuard",
+   "timeout": 30,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": {
+    "Cloud-drive": "tvfan/Cloud-drive.txt"
+   }
+  },
+  {
+   "key": "csp_wogg1",
+   "name": "[4K] 玩歌 4K弹幕",
+   "type": 3,
+   "changeable": "0",
+   "api": "csp_Duopan",
+   "filterable": 1,
+   "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0401/23/4583aa8faf27a6c64c4c60a3852b4dbb.jpg;md5;b15a066025da4ed00e30ebbea1785681",
+   "ext": {
+    "site_urls": [
+     "https://woog.nxog.fun",
+     "https://woog.nxog.eu.org",
+     "https://woog.430520.xyz",
+     "https://woog.歌.de5.net",
+     "https://ogkk.nxog.fun"
+    ],
+    "url_key": "wogg1",
+    "threadinfo": {
+     "chunksize": 443,
+     "threads": 16
+    }
+   }
+  },
+  {
+   "key": "夸快夸快",
+   "name": "[4K] 夸快 4K弹幕",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0406/21/a0981745ae6fd0e26a17a52285798b64.jpg;md5;0e8300629856b82e40e47f098c6a3f2c",
+   "ext": {
+    "site": [
+     "https://woog.430520.xyz",
+     "https://ogkk.nxog.fun",
+     "https://woog.nxog.fun",
+     "https://ogkk.nxog.de5.net"
+    ]
+   }
+  },
+  {
+   "key": "csp_woog2",
+   "name": "[4K] 装歌 4K弹幕",
+   "type": 3,
+   "changeable": "0",
+   "api": "csp_Duopan",
+   "filterable": 1,
+   "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0401/23/abb191e4d5a03e77affb6f96a9a86d0c.jpg;md5;32a678c309f3c9129fff5f9c7271375e",
+   "ext": {
+    "site_urls": [
+     "https://ogkk.nxog.fun",
+     "https://ogkk.nxog.eu.org",
+     "https://ogkk.430520.xyz",
+     "https://ogkk.歌.de5.net",
+     "https://woog.430520.xyz"
+    ],
+    "url_key": "woog2",
+    "threadinfo": {
+     "chunksize": 430,
+     "threads": 16
+    }
+   }
+  },
+  {
+   "key": "新6V",
+   "name": "[4K] 新6V磁力",
+   "type": 3,
+   "api": "csp_SixVGuard",
+   "timeout": 10,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://www.xb6v.com/"
+  }
+ ],
+ "rules": [
+  {
+   "name": "cdn.ryplay",
+   "hosts": [
+    "cdn.ryplay"
+   ],
+   "regex": [
+    "5.480000",
+    "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:5.480000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+    "#EXT-X-DISCONTINUITY\\s*\\r?\\n#EXTINF:5.320000,\\s*\\r?\\n.+\\.ts\\s*\\r?\\n(?:#EXTINF:[\\d.]+,\\s*\\r?\\n.+\\.ts\\s*\\r?\\n)*?#EXTINF:3.360000,\\s*\\r?\\n.+\\.ts\\s*\\r?\\n#EXT-X-DISCONTINUITY",
+    "#EXT-X-DISCONTINUITY\\s*\\r?\\n#EXTINF:4.000000,\\s*\\r?\\n.+\\.ts\\s*\\r?\\n(?:#EXTINF:[\\d.]+,\\s*\\r?\\n.+\\.ts\\s*\\r?\\n)*?#EXTINF:0.560000,\\s*\\r?\\n.+\\.ts\\s*\\r?\\n#EXT-X-DISCONTINUITY",
+    "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
+   ]
+  }
+ ],
+ "logo": "https://bdcache1-f1.v3mh.com/image/25-12-16/6941612717007.gif",
+ "hosts": [
+  "img1.wsyzy.org=danmu.888484.xyz",
+  "fiizvfck.top=danmu.888484.xyz"
+ ],
+ "lives": [
+  {
+   "name": "Kimentanm",
+   "type": 0,
+   "url": "./lib/iptv.m3u",
+   "playerType": 2
+  },
+  {
+   "name": "develop202",
+   "type": 0,
+   "url": "./lib/interface.txt",
+   "playerType": 2,
+   "epg": "http://diyp5.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "范明明（需开启V6网络）",
+   "type": 0,
+   "url": "./lib/3d75a78a0fc7ede372c03598d6d10367.m3u",
+   "playerType": 2
+  },
+  {
+   "name": "虎牙一起看",
+   "type": 0,
+   "url": "./lib/huyayqk.m3u",
+   "playerType": 2,
+   "timeout": 10,
+   "ua": "okHttp/Mod-1.5.0.0"
+  },
+  {
+   "name": "斗鱼一起看",
+   "type": 0,
+   "url": "./lib/douyuyqk.m3u",
+   "playerType": 2,
+   "timeout": 10,
+   "ua": "okHttp/Mod-1.5.0.0"
+  },
+  {
+   "name": "B站直播",
+   "type": 0,
+   "url": "./lib/bililive.m3u",
+   "playerType": 2,
+   "timeout": 10,
+   "ua": "okHttp/Mod-1.5.0.0"
+  },
+  {
+   "name": "YY轮播",
+   "type": 0,
+   "url": "./lib/yylunbo.m3u",
+   "playerType": 2,
+   "timeout": 10,
+   "ua": "okHttp/Mod-1.5.0.0"
+  }
+ ],
+ "comment": "4K精选 | 源:饭太线路 | 4K线路5条(真4K标志1条)"
+}
