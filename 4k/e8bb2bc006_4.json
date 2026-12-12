@@ -1,0 +1,256 @@
+{
+ "spider": "./custom_spider.jar",
+ "rulefrom": "规则来自道长仓库 https://github.com/hjdhnx/dr_py",
+ "rulepack": "香雅情整理打包(2023-08-22 22:39:59)",
+ "sites": [
+  {
+   "key": "drpy_js_4K电影网",
+   "name": "[4K] 4K电影网[js]",
+   "type": 3,
+   "api": "./libs/drpy2.min.js",
+   "ext": "./js/4K电影网.js"
+  },
+  {
+   "key": "drpy_js_EMO蓝光[V2]",
+   "name": "[4K] EMO蓝光[V2][js]",
+   "type": 3,
+   "api": "./libs/drpy2.min.js",
+   "ext": "./js/EMO蓝光[V2].js"
+  },
+  {
+   "key": "drpy_js_Fun4K",
+   "name": "[4K] Fun4K[js]",
+   "type": 3,
+   "api": "./libs/drpy2.min.js",
+   "ext": "./js/Fun4K.js"
+  },
+  {
+   "key": "drpy_js_磁力熊[磁]",
+   "name": "[4K] 磁力熊[磁][js]",
+   "type": 3,
+   "api": "./libs/drpy2.min.js",
+   "ext": "./js/磁力熊[磁].js"
+  }
+ ],
+ "lives": [
+  {
+   "name": "在线",
+   "type": "0",
+   "pass": true,
+   "url": "http://home.jundie.top:81/ray/tvlive.txt",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "本地",
+   "type": "0",
+   "pass": true,
+   "url": "clan://XYQTVBox/live.txt",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  }
+ ],
+ "rules": [
+  {
+   "host": "www.djuu.com",
+   "rule": [
+    "mp4.djuu.com",
+    "m4a"
+   ]
+  },
+  {
+   "host": "www.sharenice.net",
+   "rule": [
+    "huoshan.com",
+    "/item/video/"
+   ],
+   "filter": []
+  },
+  {
+   "host": "www.sharenice.net",
+   "rule": [
+    "sovv.qianpailive.com",
+    "vid="
+   ],
+   "filter": []
+  },
+  {
+   "host": "www.sharenice.net",
+   "rule": [
+    "douyin.com",
+    "/play/"
+   ]
+  },
+  {
+   "host": "m.ysxs8.vip",
+   "rule": [
+    "ysting.ysxs8.vip:81",
+    "xmcdn.com"
+   ],
+   "filter": []
+  },
+  {
+   "host": "hdmoli.com",
+   "rule": [
+    ".m3u8"
+   ]
+  },
+  {
+   "host": "https://api.live.bilibili.com",
+   "rule": [
+    "bilivideo.com",
+    "/index.m3u8"
+   ],
+   "filter": [
+    "data.bilibili.com/log/web",
+    "i0.hdslb.com/bfs/live/"
+   ]
+  },
+  {
+   "host": "www.agemys.cc",
+   "rule": [
+    "cdn-tos",
+    "obj/tos-cn"
+   ]
+  },
+  {
+   "host": "www.fun4k.com",
+   "rule": [
+    "https://hd.ijycnd.com/play",
+    "index.m3u8"
+   ]
+  },
+  {
+   "host": "zjmiao.com",
+   "rule": [
+    "play.videomiao.vip/API.php",
+    "time=",
+    "key=",
+    "path="
+   ]
+  },
+  {
+   "name": "非凡量子广告",
+   "hosts": [
+    "vip.ffzy",
+    "hd.ffzy",
+    "vip.lz",
+    "hd.lz",
+    ".cdnlz",
+    "bfzy"
+   ],
+   "regex": [
+    "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+    "#EXTINF.*?\\s+.*?11697777.*?\\.ts\\s+"
+   ]
+  },
+  {
+   "name": "索尼广告",
+   "hosts": [
+    "suonizy"
+   ],
+   "regex": [
+    "15",
+    "15.2666",
+    "#EXTINF.*?\\s+.*?p1ayer.*?\\.ts\\s+",
+    "#EXTINF.*?\\s+.*?\\/video\\/original.*?\\.ts\\s+"
+   ]
+  },
+  {
+   "name": "磁力广告",
+   "hosts": [
+    "magnet"
+   ],
+   "regex": [
+    "更多",
+    "社 區",
+    "x u u",
+    "最 新",
+    "更 新",
+    "社 区",
+    "有趣",
+    "有 趣",
+    "英皇体育",
+    "全中文AV在线",
+    "澳门皇冠赌场",
+    "哥哥快来",
+    "美女荷官",
+    "裸聊",
+    "新片首发",
+    "UUE29"
+   ]
+  }
+ ],
+ "parses": [
+  {
+   "name": "1-全看",
+   "type": 0,
+   "url": "https://jx.quankan.app/?url="
+  },
+  {
+   "name": "2-虾米",
+   "type": 0,
+   "url": "https://jx.xmflv.com/?url="
+  },
+  {
+   "name": "3-咸鱼",
+   "type": 0,
+   "url": "https://jx.xyflv.com/?url="
+  },
+  {
+   "name": "4-parwix1",
+   "type": 0,
+   "url": "https://jx.bozrc.com:4433/player/?url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "mgtv",
+     "芒果",
+     "letv",
+     "乐视",
+     "pptv",
+     "PPTV",
+     "sohu",
+     "bilibili",
+     "哔哩哔哩",
+     "哔哩"
+    ]
+   }
+  },
+  {
+   "name": "5-yparse",
+   "type": 0,
+   "url": "https://jx.yparse.com/index.php?url="
+  },
+  {
+   "name": "6-jsonplayer",
+   "type": 0,
+   "url": "https://jx.jsonplayer.com/player/?url="
+  },
+  {
+   "name": "7-aidou",
+   "type": 0,
+   "url": "https://jx.aidouer.net/?url="
+  }
+ ],
+ "flags": [
+  "youku",
+  "qq",
+  "iqiyi",
+  "qiyi",
+  "letv",
+  "sohu",
+  "tudou",
+  "pptv",
+  "mgtv",
+  "wasu"
+ ],
+ "wallpaper": "https://picsum.photos/1280/720/?blur=2",
+ "comment": "4K精选 | 源:道长 | 4K线路4条(真4K标志2条)"
+}
