@@ -1,0 +1,14 @@
+{
+  "name": "Ylimhs 站点清单 2026-12-24",
+  "urls": [
+    { "name": "神马影视", "url": "http://www.menslty.com" },
+    { "name": "西瓜影音看看屋", "url": "https://www.wuji7.com" },
+    { "name": "神马电影网", "url": "https://www.szsx188.cn" },
+    { "name": "good电影网", "url": "https://www.goldqz.com" },
+    { "name": "黄果短剧", "url": "https://www.huangguoai.la" },
+    { "name": "糖心", "url": "https://www.mdvlog88.com" },
+    { "name": "ok动漫", "url": "https://www.okdm1.com" },
+    { "name": "非凡资源", "url": "http://api.ffzyapi.com/api.php/provide/vod" },
+    { "name": "jyzy资源", "url": "https://jyzyapi.com/provide/vod" }
+  ]
+}
